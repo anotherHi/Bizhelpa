@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="en-ZA">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Contact us | Bizhelpa</title>
+<meta name="description" content="Get in touch with Bizhelpa by WhatsApp, email or the contact form.">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 100 100%27%3E%3Ctext y=%27.9em%27 font-size=%2790%27%3E%F0%9F%8C%BF%3C/text%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Figtree:wght@400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+<header>
+<div class="wrap bar">
+ <a class="logo" href="/" aria-label="Bizhelpa home">Bizhelpa</a>
+ <button id="menu" aria-expanded="false" aria-controls="nav">Menu</button>
+ <nav id="nav" aria-label="Main">
+  <ul>
+   <li><a href="/">Home</a></li>
+    <li><a href="/about">About us</a></li>
+   <li><a href="/services">Services</a></li>
+   
+   <li><a href="/knowledge-centre">Knowledge centre</a></li>
+   <li><a href="/contact" aria-current="page">Contact us</a></li>
+  </ul>
+ </nav>
+</div>
+</header>
+
+<main>
+<div class="page active">
+<section class="hero"><div class="wrap">
+  <hr class="rule">
+  <h1>Get in touch with Bizhelpa</h1>
+  <p>Tell us where your business is today and where you want it to go.</p>
+ </div></section>
+ <section class="block"><div class="wrap contact">
+  <div class="ways">
+   <h2>Reach us directly</h2>
+  </div>
+  <form id="f" novalidate>
+   <label for="n">Name</label><input id="n" name="name" autocomplete="name" required>
+   <label for="e">Email address</label><input id="e" name="email" type="email" autocomplete="email" required>
+   <label for="t">Phone number</label><input id="t" name="phone" type="tel" autocomplete="tel" required>
+   <label for="s">What is your enquiry about?</label>
+   <select id="s" name="service" required>
+    <option value="">Select an option</option>
+    <option>Bizhelpa Finance</option><option>Bizhelpa Human Capital</option><option>Bizhelpa Academy</option><option>Bizhelpa Business Consulting</option><option>Complaint</option><option>Compliment</option>
+   </select>
+   <label for="m">Message</label>
+   <textarea id="m" name="message" maxlength="1000" required></textarea>
+   <div class="count"><span id="c">0</span> / 1000 characters</div>
+   <button class="btn" type="submit">Send message</button>
+   <p id="note" role="status"></p>
+  </form>
+ </div></section>
+</div>
+</main>
+
+<section class="cta">
+ <div class="wrap">
+  <h2>Let’s grow together.</h2>
+  <p class="sub">Your business deserves a partner, committed to your success.</p>
+  <a class="btn" href="/contact">Get in touch with Bizhelpa</a>
+ </div>
+</section>
+
+<footer>
+ <div class="wrap">
+  <div class="foot">
+   
+<span>Registered member</span>
+    <div class="svg-item">
+    
+   
+    <a href="https://myciba.org/" target="_blank" rel="noopener noreferrer">
+      <img src="./images/ciba.svg" alt="CIBA">
+    </a>
+    </div>
+ 
+    <div class="svg-row">
+  <div class="svg-item">
+    <a href="#" target="_blank" rel="noopener noreferrer">
+      <img src="./images/whatsapp.svg" alt="WhatsApp">
+    </a>
+  </div>
+  <div class="svg-item">
+    <a href="#" target="_blank" rel="noopener noreferrer">
+      <img src="./images/linkedIn.svg" alt="LinkedIn">
+    </a>
+  </div>
+  <div class="svg-item">
+    <a href="#" target="_blank" rel="noopener noreferrer">
+      <img src="./images/facebook.svg" alt="Facebook">
+    </a>
+  </div>
+  <div class="svg-item">
+    <a href="#" target="_blank" rel="noopener noreferrer">
+      <img src="./images/instagram.svg" alt="Instagram">
+    </a>
+  </div>
+    </div>
+    
+  </div>
+  <p class="copy">© Bizhelpa. All rights reserved.</p>
+ </div>
+
+</footer>
+
+<script src="/script.js"></script>
+</body>
+</html>
