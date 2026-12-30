@@ -10,6 +10,22 @@
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Figtree:wght@400;500;600&display=swap" rel="stylesheet">
 <link rel="stylesheet" href="styles.css">
+  <style>
+    .image-row {
+      display: flex;
+      flex-wrap: nowrap; /* Forces items to stay on one line */
+      gap: 10px;         /* Space between images */
+      width: 100%;
+    }
+
+    .image-row img {
+      width: 100%;       /* Allows images to fill their flex slot */
+      min-width: 0;      /* Prevents oversized images from overflowing the row */
+      height: auto;      /* Keeps the original aspect ratio */
+      flex: 1;           /* Gives all 3 images equal width */
+      object-fit: cover; /* Crops cleanly if you set a fixed height */
+    }
+  </style>
 </head>
 <body>
 <header>
@@ -27,6 +43,19 @@
   </ul>
  </nav>
 </div>
+  <div class="image-row">
+    <img src="./images/one.svg" alt="1">
+    <img src="./images/two.svg" alt="2">
+    <img src="./images/three.svg" alt="3">
+  </div>
+  <br/>
+  <div class="image-row">
+    <img src="./images/four.svg" alt="4">
+    <img src="./images/five.svg" alt="5">
+    <img src="./images/six.svg" alt="6">
+  </div>
+
+
 </header>
 
 <main>
@@ -68,21 +97,22 @@
   <p class="sub">Your business deserves a partner, committed to your success.</p>
   <a class="btn" href="/contact">Get in touch with Bizhelpa</a>
  </div>
+
 </section>
 
 <footer>
+  
+  
  <div class="wrap">
   <div class="foot">
    
 <span>Registered member</span>
-    <div class="svg-item">
-    
    
     <a href="https://myciba.org/" target="_blank" rel="noopener noreferrer">
       <img src="./images/ciba.svg" alt="CIBA">
     </a>
-    </div>
- 
+   
+
     <div class="svg-row">
   <div class="svg-item">
     <a href="#" target="_blank" rel="noopener noreferrer">
@@ -99,7 +129,7 @@
       <img src="./images/facebook.svg" alt="Facebook">
     </a>
   </div>
-  <div class="svg-item">
+    <div class="svg-item">
     <a href="#" target="_blank" rel="noopener noreferrer">
       <img src="./images/instagram.svg" alt="Instagram">
     </a>
